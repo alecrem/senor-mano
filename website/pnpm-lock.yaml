@@ -32,11 +32,11 @@ importers:
   .:
     dependencies:
       '@fontsource/delius':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource/lato':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@remix-run/node':
         specifier: ^2.17.5
         version: 2.17.5(typescript@6.0.3)
@@ -520,11 +520,11 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource/delius@5.3.0':
-    resolution: {integrity: sha512-gl1jlqiY302zPebYu5VPR9eimIzdaCQCLDALpqWLgU0F80mMlu7p8X8p1ivSFif/qBpttprrryErqxj/VFYzDA==}
+  '@fontsource/delius@5.3.1':
+    resolution: {integrity: sha512-Jy8HhE3ewws1RNAyu/QfrOqks8UXNI3RDWyN9SWG35vDsfULqxDMI8yrBlC5IsQpXD1FwhOF3TE44mCTRihJLw==}
 
-  '@fontsource/lato@5.3.0':
-    resolution: {integrity: sha512-0WhF/4rhrw+ErIyneKvhHn2YAl+xf8GDtllgOgOzDmeaSlLQtjpChXaQOpWhG2BchQW0WJy2zLV12Hdg0ndOMw==}
+  '@fontsource/lato@5.3.1':
+    resolution: {integrity: sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -4568,9 +4568,9 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource/delius@5.3.0': {}
+  '@fontsource/delius@5.3.1': {}
 
-  '@fontsource/lato@5.3.0': {}
+  '@fontsource/lato@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
