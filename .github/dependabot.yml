@@ -35,4 +35,8 @@ updates:
           - "vite"
           - "@vitejs/*"
           - "typescript"
+    ignore:
+      # typescript-eslint has no stable TS 7 support yet (see #395)
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
     open-pull-requests-limit: 10
